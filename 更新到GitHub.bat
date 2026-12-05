@@ -1,9 +1,9 @@
 @echo off
-chcp 936 >nul
+chcp 65001 >nul
 cd /d "%~dp0"
 echo.
 echo ==========================================
-echo   ¸üĞÂµ½ GitHub
+echo   æ›´æ–°åˆ° GitHub
 echo ==========================================
 echo.
 
@@ -11,27 +11,27 @@ git add -A
 git -c core.quotepath=false status --short
 echo.
 
-set /p msg=ÇëÊäÈëÕâ´Î¸ÄÁËÊ²Ã´£¨Ö±½Ó»Ø³µÓÃÊ±¼ä´Á£©:
-if "%msg%"=="" set msg=¸üĞÂ %date% %time%
+set /p msg=è¯·è¾“å…¥è¿™æ¬¡æ”¹äº†ä»€ä¹ˆï¼ˆç›´æ¥å›è½¦ç”¨æ—¶é—´æˆ³ï¼‰:
+if "%msg%"=="" set msg=æ›´æ–° %date% %time%
 
 git commit -m "%msg%"
 if errorlevel 1 (
   echo.
-  echo Ã»ÓĞĞèÒªÌá½»µÄ¸Ä¶¯¡£
+  echo æ²¡æœ‰éœ€è¦æäº¤çš„æ”¹åŠ¨ã€‚
   pause
   exit /b
 )
 
 echo.
-echo ÕıÔÚÍÆËÍµ½ GitHub...
+echo æ­£åœ¨æ¨é€åˆ° GitHub...
 git push
 if errorlevel 1 (
   echo.
-  echo ÍÆËÍÊ§°Ü£¬¼ì²éÍøÂç»òÃÜÔ¿¡£
+  echo æ¨é€å¤±è´¥ï¼Œæ£€æŸ¥ç½‘ç»œæˆ–å¯†é’¥ã€‚
   pause
   exit /b
 )
 
 echo.
-echo Íê³É£ºhttps://github.com/Dageggb/ScreenTranslate
+echo å®Œæˆï¼šhttps://github.com/Dageggb/ScreenTranslate
 pause

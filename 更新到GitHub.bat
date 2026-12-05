@@ -14,7 +14,9 @@ echo.
 set /p msg=请输入这次改了什么（直接回车用时间戳）:
 if "%msg%"=="" set msg=更新 %date% %time%
 
-git commit -m "%msg%"
+echo %msg%> _msg.tmp
+git -c i18n.commitEncoding=utf-8 commit -F _msg.tmp
+del _msg.tmp
 if errorlevel 1 (
   echo.
   echo 没有需要提交的改动。

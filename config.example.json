@@ -1,0 +1,16 @@
+{
+  "api_key": "",
+  "base_url": "https://api.deepseek.com/v1",
+  "model": "deepseek-flash",
+  "target_lang": "简体中文",
+  "hotkey": "ctrl+alt+t",
+  "show_original": true,
+  "extra_prompt": "",
+  "ephemeral": false,
+  "clear_clipboard_sec": 0,
+  "idle_unload_sec": 600,
+  "target_lang_key": "zh",
+  "ocr_lang": "auto",
+  "hotkey_window": "ctrl+alt+w",
+  "hotkey_screen": "ctrl+alt+f"
+}

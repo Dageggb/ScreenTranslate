@@ -1,0 +1,14 @@
+﻿# 配置（含你的 API Key，绝不上传）
+config.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 临时测试图
+_*.png
+*.log
+
+# 系统文件
+Thumbs.db
+.DS_Store

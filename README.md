@@ -325,3 +325,7 @@ _engine = RapidOCR(rec_model_path="你的_japan_rec.onnx")
 ```
 
 模型可从这里下载（PaddleOCR 的 japan_PP-OCRv3_rec），我可以帮你配。
+
+## 更新日志
+
+- 2026-12-05　首次发布：框选翻译、原位覆盖、多语言互转、零残留模式
